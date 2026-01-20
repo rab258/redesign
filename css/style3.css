@@ -1,0 +1,58 @@
+/* HERO */
+.food-hero {
+  height: 280px;
+  position: relative;
+  overflow: hidden;
+}
+
+.food-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.food-hero .hero-text {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #fff;
+  text-align: center;
+}
+
+/* FILTER */
+.food-filter {
+  margin: 40px 0;
+}
+
+/* PRODUCT GRID */
+.food-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.food-card {
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.food-card .thumb {
+  height: 180px;
+}
+
+.food-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.food-card .info {
+  padding: 14px;
+}
+
+.food-card .price {
+  font-weight: bold;
+  color: #2e7d32;
+}

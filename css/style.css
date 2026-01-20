@@ -1,0 +1,296 @@
+/* RESET */
+/* GNB 기본 초기화 */
+.gnb a {
+  text-decoration: none;   /* ⭐ 밑줄 제거 */
+  color: #111;
+  font-size: 14px;
+  padding: 0 30px;
+  line-height: 52px;       /* header 높이와 맞춤 */
+}
+
+/* 네비 간격 일정하게 */
+.gnb {
+  display: flex;
+  align-items: center;
+}
+
+/* hover / active */
+.gnb a:hover,
+.gnb a.active {
+  color: #4285f4;
+  color:#fff;
+  font-weight: 600;
+}
+
+* {
+  text-decoration:none;
+  color:#111;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Pretendard, sans-serif;
+  background: #f5f6f7;
+  color: #111;
+}
+
+.container {
+  max-width: 1200px;
+  padding: 0 16px;
+  margin: 0 auto;
+}
+
+/* HEADER */
+.header {
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+}
+
+.header-inner {
+  height: 72px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo {
+  color: #4285f4;
+}
+
+.search {
+  flex: 1;
+  height: 40px;
+  padding: 0 14px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.header-icons {
+  display: flex;
+  gap: 12px;
+  font-size: 14px;
+}
+
+/* HERO */
+.hero {
+  margin: 32px auto;
+}
+
+.hero-box {
+  height: 360px;
+  background: #e3ecff;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  transition: transform .3s;
+}
+
+.hero-box:hover {
+  transform: scale(1.02);
+}
+
+/* CATEGORY */
+.category-list {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 12px;
+  list-style: none;
+  margin-bottom: 48px;
+}
+
+.category-list li {
+  background: #fff;
+  padding: 18px 0;
+  text-align: center;
+  border-radius: 50px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all .2s;
+}
+
+.category-list li:hover {
+  background: #4285f4;
+  color: #fff;
+}
+
+/* SECTION */
+section h2 {
+  margin-bottom: 16px;
+}
+
+/* PRODUCT GRID */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.card {
+  height: 260px;
+  background: #fff;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all .25s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+}
+
+/* BANNER */
+.banner-box {
+  height: 140px;
+  background: #4285f4;
+  color: #fff;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 56px 0;
+  cursor: pointer;
+  transition: opacity .2s;
+}
+
+.banner-box:hover {
+  opacity: .85;
+}
+
+/* BEST */
+.best .product-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* FOOTER */
+.footer {
+  margin-top: 80px;
+  padding: 32px 0;
+  background: #eee;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* ======================
+   📱 RESPONSIVE
+====================== */
+
+/* 태블릿 */
+@media (max-width: 1024px) {
+  .category-list {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .best .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 모바일 */
+@media (max-width: 600px) {
+  .header-inner {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 12px 0;
+  }
+
+  .search {
+    width: 100%;
+  }
+
+  .hero-box {
+    height: 1240px;
+    font-size: 18px;
+  }
+
+  .category-list {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .product-grid,
+  .best .product-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* =========================
+   이미지 공통 처리
+========================= */
+.hero-box img,
+.card img,
+.banner-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* HERO */
+.hero-box {
+  height: 360px;
+  border-radius: 16px;
+  overflow: hidden; /* 중요 */
+}
+
+/* PRODUCT CARD */
+.card {
+  height: 260px;
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden; /* 중요 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all .25s ease;
+}
+
+/* HOVER 효과 */
+.card:hover img {
+  transform: scale(1.05);
+}
+
+.card img {
+  transition: transform .3s ease;
+}
+
+/* BANNER */
+.banner-box {
+  height: 140px;
+  border-radius: 14px;
+  overflow: hidden; /* 중요 */
+  margin: 56px 0;
+  cursor: pointer;
+}
+
+.banner-box:hover img {
+  opacity: .9;
+}
+
+/* =========================
+   반응형 이미지 높이
+========================= */
+@media (max-width: 600px) {
+  .hero-box {
+    height: 220px;
+  }
+
+  .card {
+    height: 220px;
+  }
+
+  .banner-box {
+    height: 120px;
+  }
+}

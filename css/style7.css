@@ -1,0 +1,102 @@
+/* ===== HERO ===== */
+.book-hero {
+  height: 220px;
+  background: #f6f5f3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.book-hero h2 {
+  font-size: 42px;
+  letter-spacing: 3px;
+}
+
+.book-hero p {
+  margin-top: 8px;
+  color: #666;
+}
+
+/* ===== FILTER ===== */
+.book-filter {
+  margin: 40px 0 30px;
+}
+
+.book-filter ul {
+  display: flex;
+  gap: 30px;
+}
+
+.book-filter li {
+  font-size: 15px;
+  color: #555;
+  cursor: pointer;
+}
+
+/* ===== BOOK GRID ===== */
+.book-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+/* 카드 */
+.book-card {
+  background: #fff;
+  transition: .25s;
+}
+
+.book-card:hover {
+  transform: translateY(-4px);
+}
+
+/* 책 표지 */
+.book-card .thumb {
+  height: 260px;   /* 🔥 세로형 */
+  background: #eee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.book-card img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+/* 정보 */
+.book-card .info {
+  padding: 16px 4px;
+}
+
+.book-card .title {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.book-card .author {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #888;
+}
+
+.book-card .price {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #222;
+}
+
+/* 반응형 */
+@media (max-width: 1024px) {
+  .book-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .book-list {
+    grid-template-columns: 1fr;
+  }
+}

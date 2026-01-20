@@ -1,0 +1,213 @@
+/* =========================
+   STYLE 2 : FASHION
+========================= */
+
+/* HERO */
+.fashion-hero {
+  height: 260px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #111, #333);
+  display: flex;
+  align-items: center;
+  padding: 40px;
+  margin: 40px 0;
+  color: #fff;
+}
+
+.fashion-hero h2 {
+  font-size: 36px;
+  letter-spacing: 2px;
+}
+
+.fashion-hero p {
+  margin-top: 8px;
+  opacity: 0.8;
+}
+
+/* WRAP */
+.fashion-wrap {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 32px;
+}
+
+/* FILTER */
+.filter {
+  background: #fff;
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.filter h3 {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.filter ul {
+  list-style: none;
+  margin-bottom: 24px;
+}
+
+.filter li {
+  font-size: 14px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  color: #555;
+}
+
+.filter li:hover {
+  color: #4285f4;
+}
+
+/* PRODUCT GRID */
+.fashion-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+/* CARD */
+.fashion-card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all .25s ease;
+}
+
+.fashion-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(0,0,0,0.12);
+}
+
+/* IMAGE */
+.fashion-card .thumb {
+  height: 220px;
+  background: #eaeaea;
+}
+
+/* INFO */
+.fashion-card .info {
+  padding: 14px;
+}
+
+.fashion-card .brand {
+  font-size: 12px;
+  color: #888;
+}
+
+.fashion-card .name {
+  font-size: 14px;
+  margin: 6px 0;
+}
+
+.fashion-card .price {
+  font-size: 15px;
+  font-weight: bold;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .fashion-wrap {
+    grid-template-columns: 1fr;
+  }
+
+  .fashion-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .fashion-hero {
+    height: 200px;
+    padding: 24px;
+  }
+
+  .fashion-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== 패션 상품 카드 ===== */
+
+.fashion-card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: .25s ease;
+}
+
+/* 이미지 영역 ↓ 줄이기 */
+.fashion-card .thumb {
+  height: 180px;              /* 🔥 기존보다 줄임 */
+  overflow: hidden;
+  background: #f0f0f0;
+}
+
+/* 이미지 맞춤 */
+.fashion-card .thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* 텍스트 영역 여유 */
+.fashion-card .info {
+  padding: 12px 14px 16px;
+}
+
+.fashion-card .brand {
+  font-size: 12px;
+  color: #888;
+}
+
+.fashion-card .name {
+  font-size: 14px;
+  margin: 6px 0;
+}
+
+.fashion-card .price {
+  font-size: 15px;
+  font-weight: 600;
+}
+/* ===== 패션 HERO ===== */
+
+.fashion-hero {
+  height: 260px;
+  border-radius: 18px;
+  overflow: hidden;
+  position: relative;
+  margin: 40px 0;
+}
+
+/* 배너 이미지 박스 */
+.fashion-hero .hero-image {
+  position: absolute;
+  inset: 0;
+}
+
+.fashion-hero .hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;   /* ⭐ 핵심 */
+}
+
+/* 텍스트 오버레이 */
+.fashion-hero .hero-text {
+  position: relative;
+  z-index: 2;
+  padding: 40px;
+  color: #fff;
+}
+
+.fashion-hero h2 {
+  font-size: 36px;
+  letter-spacing: 2px;
+}
+
+.fashion-hero p {
+  margin-top: 8px;
+  opacity: .85;
+}
+

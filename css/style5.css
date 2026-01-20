@@ -1,0 +1,90 @@
+/* ===== HERO ===== */
+.digital-hero {
+  height: 300px;
+  position: relative;
+  overflow: hidden;
+}
+
+.digital-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.digital-hero .hero-text {
+  position: absolute;
+  right: 10%;
+  bottom: 50px;
+  color: #fff;
+  text-align: right;
+}
+
+/* ===== FILTER ===== */
+.digital-filter {
+  margin: 40px 0 20px;
+}
+
+.digital-filter ul li {
+  padding: 6px 0;
+  color: #333;
+}
+
+/* ===== PRODUCT GRID ===== */
+.digital-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 26px;
+}
+
+/* 카드 */
+.digital-card {
+  background: #111;
+  color: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+  transition: .25s;
+}
+
+.digital-card:hover {
+  transform: translateY(-6px);
+}
+
+/* 이미지 */
+.digital-card .thumb {
+  height: 180px;
+  background: #000;
+}
+
+.digital-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* 정보 */
+.digital-card .info {
+  padding: 14px;
+}
+
+.digital-card .name {
+  font-size: 14px;
+}
+
+.digital-card .price {
+  margin-top: 6px;
+  font-weight: bold;
+  color: #4fc3f7;
+}
+
+/* 반응형 */
+@media (max-width: 1024px) {
+  .digital-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .digital-list {
+    grid-template-columns: 1fr;
+  }
+}
